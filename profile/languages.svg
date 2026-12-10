@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">tognonm&#39;s languages</title>
-  <desc id="descId">Jupyter Notebook: 42.7%, SQL: 25.5%, Python: 10.1%, YAML: 8.8%, Markdown: 6.8%, JSON: 5.5%, Other: 0.4%. calculated analyzing all 128 pull requests</desc>
+  <desc id="descId">Jupyter Notebook: 42.5%, SQL: 25.5%, Python: 10.1%, YAML: 9.1%, Markdown: 6.8%, JSON: 5.5%, Other: 0.4%. calculated analyzing all 130 pull requests</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -68,7 +68,7 @@
       <g class="entry" style="animation-delay: 120ms" transform="translate(0.0, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-0)"/>
         <text class="name" x="16" y="11">Jupyter Notebook</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">42.7%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">42.5%</text>
       </g>
       <g class="entry" style="animation-delay: 190ms" transform="translate(211.5, 0)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-1)"/>
@@ -83,7 +83,7 @@
       <g class="entry" style="animation-delay: 330ms" transform="translate(211.5, 21)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-3)"/>
         <text class="name" x="16" y="11">YAML</text>
-        <text class="share" x="199.5" y="11" text-anchor="end">8.8%</text>
+        <text class="share" x="199.5" y="11" text-anchor="end">9.1%</text>
       </g>
       <g class="entry" style="animation-delay: 400ms" transform="translate(0.0, 42)">
         <circle cx="4" cy="7.5" r="4" fill="var(--lang-4)"/>
@@ -101,6 +101,6 @@
         <text class="share" x="199.5" y="11" text-anchor="end">0.4%</text>
       </g>
     </g>
-    <text class="note" x="0" y="100">calculated analyzing all 128 pull requests</text>
+    <text class="note" x="0" y="100">calculated analyzing all 130 pull requests</text>
   </g>
 </svg>
